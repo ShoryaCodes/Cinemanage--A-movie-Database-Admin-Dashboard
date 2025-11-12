@@ -6,7 +6,7 @@ import MiniProject_Backend
 class Movie:
     def __init__(self, root):
         self.root = root
-        self.root.title("Online Movie Ticket Booking System")
+        self.root.title("CineManage – A Movie Database Admin Dashboard")
         self.root.geometry("1350x750+0+0")
         self.root.config(bg="black")
 
@@ -20,7 +20,7 @@ class Movie:
         Rating = StringVar()
 
         def iExit():
-            iExit = tkinter.messagebox.askyesno("Online Movie Ticket Booking System", "Are you sure you want to exit?")
+            iExit = tkinter.messagebox.askyesno("CineManage – A Movie Database Admin Dashboard", "Are you sure you want to exit?")
             if iExit > 0:
                 root.destroy()
 
@@ -101,7 +101,7 @@ class Movie:
 
         TFrame = Frame(MainFrame, bd=5, padx=54, pady=8, bg="black", relief=RIDGE)
         TFrame.pack(side=TOP)
-        self.TFrame = Label(TFrame, font=('Arial', 40, 'bold'), text="ONLINE MOVIE TICKET BOOKING SYSTEM",
+        self.TFrame = Label(TFrame, font=('Arial', 40, 'bold'), text="CineManage – A Movie Database Admin Dashboard",
                             bg="black", fg="orange")
         self.TFrame.grid()
 
